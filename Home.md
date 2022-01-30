@@ -19,6 +19,6 @@ ex. helloPython N기 - mtak
 9. file structure format
 `stepN > intraId > 파일 이름.py`
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/659be34e-f5f7-48ad-bef3-8c20a8177576/Untitled.png)
+![image](https://user-images.githubusercontent.com/48946398/151697724-7c7084ee-7cfa-4f23-bb9c-e0b2a1542e5f.png)
 
 1. PR은 2주 단위로 merge 한다.
