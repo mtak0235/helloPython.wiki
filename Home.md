@@ -24,4 +24,4 @@ ex. helloPython N기 - mtak
 
 ![image](https://user-images.githubusercontent.com/48946398/151697724-7c7084ee-7cfa-4f23-bb9c-e0b2a1542e5f.png)
 
-1. PR은 2주 단위로 merge 한다.
+**PR은 2주 단위로 merge 한다.**
