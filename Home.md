@@ -55,5 +55,5 @@
     회의에 불참시 slack helloPython에 알린다.
 
 ***
+![화면 캡처 2022-03-27 174711](https://user-images.githubusercontent.com/48946398/160273983-6c431c8e-072f-43c9-abe7-d0d60b65c4a3.png)
 
-![image-20220327174616587](C:\Users\192293\AppData\Roaming\Typora\typora-user-images\image-20220327174616587.png)
