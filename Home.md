@@ -32,7 +32,7 @@
 9. file structure format
    `StepByStep> 문제 카테고리 제목 > intraId > 문제번호.py`
 
-   `CodePlus> 문제 카테고리 제목> intraId> 파일번호.py`
+   `CodePlus> 문제 카테고리 제목> intraId> 문제번호.py`
 
 10. 문제 카테고리 제목 규칙
 
