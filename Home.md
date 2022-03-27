@@ -42,7 +42,7 @@
 
       ex. `401-다이나믹 프로그래밍1(연습)` -> `401_다이나믹프로그래밍1_연습_`
 
-    ![image-20220327172959508](C:\Users\192293\AppData\Roaming\Typora\typora-user-images\image-20220327172959508.png)
+![image](https://user-images.githubusercontent.com/48946398/160274110-50392310-068e-4f93-a52f-f9c9991ead93.png)
 
     
 
@@ -55,5 +55,3 @@
     회의에 불참시 slack helloPython에 알린다.
 
 ***
-![화면 캡처 2022-03-27 174711](https://user-images.githubusercontent.com/48946398/160273983-6c431c8e-072f-43c9-abe7-d0d60b65c4a3.png)
-
