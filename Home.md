@@ -44,7 +44,7 @@
 
 ![image](https://user-images.githubusercontent.com/48946398/160274110-50392310-068e-4f93-a52f-f9c9991ead93.png)
 
-    
+    WARNING: 파일의 이름은 number로 통일한다.
 
 11. 2주 단위로 일요일에 회의를 진행한다.
 
