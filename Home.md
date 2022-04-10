@@ -6,7 +6,7 @@
 
 ***
 
-1. 14일(2주) 중 **10일 이상 commit log**가 있어야 한다. 
+1. 14일(2주) 중 **8일 이상 commit log**가 있어야 한다. 
    그렇지 않으면 repository의 contributor에서 지워지고 
    slack helloPython에서 계정이 inactive된다.
 
