@@ -43,6 +43,8 @@
       ex. `401-다이나믹 프로그래밍1(연습)` -> `401_다이나믹프로그래밍1_연습_`
 
 ![image](https://user-images.githubusercontent.com/48946398/160274110-50392310-068e-4f93-a52f-f9c9991ead93.png)
+![스크린샷 2022-04-24 오후 3 21 37](https://user-images.githubusercontent.com/48946398/164959610-d0ad686e-be03-4380-abc5-9c761d760712.png)
+
 
     WARNING: 파일의 이름은 number로 통일한다.
 
