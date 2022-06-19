@@ -76,7 +76,7 @@
 `git branch -b intraID`
 를 한다.
 
-3. ☝️ 위의 **Policy**에 따라 열심히 문제를 푼 후 commit 및 
+3. 위의 **Policy**에 따라 문제를 푼 후 commit 및 
 `git push origin intraId`
 로 push 한다.
 
