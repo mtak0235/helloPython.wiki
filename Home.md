@@ -80,7 +80,7 @@
 `git push origin intraId`
 로 push 한다.
 
-    **아래는 한 번만 실행한다.**
+    🚀 **아래는 한 번만 실행한다.** 
 
 4. helloPython github website 메뉴의 `Pull requests`를 누른다.
 
