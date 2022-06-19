@@ -70,23 +70,23 @@
 ## helloPython 시작하기
 ### A to Z
 
-1. helloPython repository를 clone 한다.
+1. **helloPython repository**를 clone 한다.
 
-2. 'git reset --hard 36bc5d3' 명령어 실행 후 
-'git branch -b intra id'
+2. `git reset --hard 36bc5d3` 명령어 실행 후 
+`git branch -b intraID`
 를 한다.
 
 3. 생성한 branch로 이동한 후 위의 **Policy**에 따라 열심히 문제를 푼 후 commit 및 
-'git push origin intra id'
+`git push origin intraId`
 로 push 한다.
 
     **아래는 한 번만 실행한다.**
 
-4. helloPython github website 메뉴의 **Pull requests**를 누른다.
+4. helloPython github website 메뉴의 `Pull requests`를 누른다.
 
-5. **New pull request**를 누른 후 **base: master <- compare: intra id**로 설정한 다음 **Create pull request**를 누른다.
+5. `New pull request`를 누른 후 `base: master <- compare: intraId`로 설정한 다음 `Create pull request`를 누른다.
 
-6. **helloPython N기 - intra id** 제목으로 만든다.
+6. `helloPython N기 - intraId` 제목으로 만든다.
 
-7. **Merge pull request**는 2주 후 일요일에 진행한다.
+7. `Merge pull request`는 2주 후 일요일에 진행한다.
 
