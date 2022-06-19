@@ -64,3 +64,25 @@
 * 온라인 참여를 원할 시 slack helloPython에 온라인 송출 부탁을 한다.
 * 월요일 오후 8시 전까지 같이 이야기하고 싶은 코드 혹은 문제를 올린다.
 * 문제가 3개를 넘어갈 시 다음 라이브 코딩 세션으로 넘어간다.
+
+***
+
+## helloPython 시작하기
+### A to Z
+
+1. helloPython repository를 clone 한다.
+
+2. 'git reset --hard 36bc5d3' 명령어 실행 후 'git branch -b <intra id>'를 한다.
+
+3. 생성한 branch로 이동한 후 위의 **Policy**에 따라 열심히 문제를 푼 후 commit 및 'git push origin <intra id>'로 push 한다.
+
+    **아래는 한 번만 실행한다.**
+
+4. helloPython github website 메뉴의 **Pull requests**를 누른다.
+
+5. **New pull request**를 누른 후 **base: master <- compare: <intra id>**로 설정한 다음 **Create pull request**를 누른다.
+
+6. **helloPython N기 - <intra id>** 제목으로 만든다.
+
+7. **Merge pull request**는 2주 후 일요일에 진행한다.
+
