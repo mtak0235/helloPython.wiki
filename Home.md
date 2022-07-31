@@ -74,8 +74,7 @@
 
 1. **helloPython repository**를 clone 한다.
 
-2. `git reset --hard 36bc5d3` 명령어 실행 후 
-`git branch -b intraID`
+2.`git branch -b intraID`
 를 한다.
 
 3. 위의 **Policy**에 따라 문제를 푼 후 commit 및 
